@@ -364,6 +364,86 @@ h1 em {
   background: #ed8a45;
 }
 
+/* Testimonials and statistics band */
+.testimonials {
+  width: auto;
+  height: 86px !important;
+  display: grid !important;
+  grid-template-columns: 150px 150px 1fr !important;
+  margin: 12px 12px 0 !important;
+  background: #fff !important;
+  overflow: hidden !important;
+}
+
+.testimonials > div:nth-child(1),
+.testimonials > div:nth-child(2) {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.testimonials > div:nth-child(1) {
+  border-right: 1px solid #f5eee7 !important;
+}
+
+.testimonials > div strong {
+  color: #ef7f32 !important;
+  font-size: 12px !important;
+  line-height: 1 !important;
+  font-weight: 400 !important;
+}
+
+.testimonials > div span {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.testimonials > div:nth-child(1) span,
+.testimonials > div:nth-child(2) span {
+  margin-top: 7px !important;
+  color: #99938e !important;
+  font-size: 5.5px !important;
+  letter-spacing: 1.1px !important;
+}
+
+.testimonials > div:nth-child(3) {
+  height: 86px !important;
+  display: grid !important;
+  grid-template-columns: 44px 1fr 58px !important;
+  align-items: center !important;
+  padding: 0 10px 0 18px !important;
+  background: #f3a36f !important;
+  color: #fff !important;
+}
+
+.testimonials blockquote {
+  margin: 0 !important;
+  text-align: right !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 7.5px !important;
+  line-height: 1.55 !important;
+}
+
+.testimonials blockquote footer {
+  margin-top: 8px !important;
+  color: #fff7ef !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 5.5px !important;
+  letter-spacing: 1.2px !important;
+}
+
+.testimonials button {
+  width: 21px !important;
+  height: 21px !important;
+  border: 0 !important;
+  background: #fff7ef !important;
+  color: #ef7f32 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 9px !important;
+  cursor: pointer !important;
+}
+
 @media (max-width: 900px) {
   .site-header {
     grid-template-columns: 88px 1fr 150px;
