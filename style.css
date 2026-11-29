@@ -107,11 +107,8 @@ body {
 }
 
 main {
-  height: auto;
-}
-
-main {
   width: 660px;
+  height: auto;
 }
 
 .hero {
@@ -1624,12 +1621,11 @@ h1 em {
   }
 
   .collection-copy {
-    padding-left: 40px;
+    padding-left: 28px;
   }
 
   .still-life {
-    transform: scale(0.85);
-    transform-origin: right bottom;
+    transform: none;
   }
 }
 
