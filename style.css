@@ -21,7 +21,7 @@ body {
 .site-header {
   height: 60px;
   display: grid;
-  grid-template-columns: 240px 1fr 240px;
+  grid-template-columns: 88px 1fr 150px;
   align-items: center;
   border-bottom: 1px solid #eeeae3;
   padding: 0 28px;
@@ -89,11 +89,11 @@ body {
 }
 
 .bag {
-  height: 28px;
+  height: 23px;
   display: flex;
   align-items: center;
   gap: 7px;
-  padding: 0 10px;
+  padding: 0 9px;
   border: 1px solid #f2bda1;
   border-radius: 20px;
   color: var(--ink);
@@ -121,7 +121,7 @@ main {
 
 h1 {
   margin: 0;
-  max-width: 680px;
+  max-width: 560px;
   text-transform: uppercase;
   font-size: 20px;
   line-height: 1.38;
@@ -366,19 +366,15 @@ h1 em {
 
 @media (max-width: 900px) {
   .site-header {
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: 88px 1fr 150px;
   }
 
   .main-nav {
-    gap: 12px;
-  }
-
-  .main-nav a:nth-last-child(-n + 3) {
-    display: none;
+    gap: 20px;
   }
 
   .hero {
-    padding-left: 40px;
+    padding-left: 28px;
   }
 
   .collection-copy {
