@@ -143,15 +143,17 @@ h1 em {
   display: grid;
   grid-template-columns: 48% 52%;
   border-top: 1px solid #f2eee7;
+  border-bottom: 1px solid #f2eee7;
   overflow: hidden;
+  background: #fdfaf5;
 }
 
 .collection-copy {
-  padding: 6px 28px 18px;
+  padding: 6px 28px 16px;
 }
 
 .eyebrow {
-  margin: 0 0 12px;
+  margin: 0 0 10px;
   color: #817c78;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 6.5px;
@@ -159,7 +161,7 @@ h1 em {
 }
 
 .season {
-  margin: 0 0 20px;
+  margin: 0 0 16px;
   color: #d77c49;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 7px;
@@ -180,7 +182,7 @@ h1 em {
   display: flex;
   align-items: center;
   gap: 5px;
-  margin-bottom: 11px;
+  margin-bottom: 8px;
 }
 
 .dot {
@@ -203,7 +205,7 @@ h1 em {
 }
 
 .description {
-  margin: 0 0 18px;
+  margin: 0 0 14px;
   color: #77716e;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 7px;
@@ -232,8 +234,8 @@ h1 em {
 
 .plant {
   position: absolute;
-  left: 105px;
-  top: 14px;
+  left: 58px;
+  top: 12px;
   width: 90px;
   height: 104px;
 }
@@ -270,7 +272,7 @@ h1 em {
 
 .vase {
   position: absolute;
-  left: 185px;
+  left: 145px;
   top: 56px;
   width: 42px;
   height: 76px;
@@ -293,7 +295,7 @@ h1 em {
 
 .tray {
   position: absolute;
-  left: 56px;
+  left: 20px;
   bottom: 14px;
   width: 220px;
   height: 24px;
@@ -304,7 +306,7 @@ h1 em {
 
 .cup {
   position: absolute;
-  left: 91px;
+  left: 55px;
   bottom: 35px;
   width: 82px;
   height: 48px;
@@ -322,9 +324,9 @@ h1 em {
   box-shadow: inset -5px -4px 0 #e78243;
 }
 
-.orange-one { left: 200px; bottom: 16px; }
-.orange-two { left: 220px; bottom: 12px; }
-.orange-three { left: 212px; bottom: 30px; }
+.orange-one { left: 145px; bottom: 16px; }
+.orange-two { left: 167px; bottom: 12px; }
+.orange-three { left: 157px; bottom: 30px; }
 
 .orange-slice {
   position: absolute;
@@ -356,7 +358,7 @@ h1 em {
 
 .small-orange {
   position: absolute;
-  right: 116px;
+  right: 98px;
   bottom: 12px;
   width: 15px;
   height: 15px;
