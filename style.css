@@ -465,6 +465,341 @@ h1 em {
   cursor: pointer !important;
 }
 
+.rituals {
+  height: 208px !important;
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  margin: 12px 6px 0 !important;
+  background: #fff !important;
+  border: 1px solid #ece8e1 !important;
+  overflow: hidden;
+}
+
+.rituals > article {
+  min-width: 0;
+  height: 208px;
+}
+
+.rituals > article:nth-child(1) {
+  border-right: 1px solid #ece8e1;
+}
+
+.rituals > article:nth-child(1) > div {
+  transform-origin: center;
+}
+
+.rituals > article:nth-child(2) {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  padding-top: 28px !important;
+  border-right: 1px solid #ece8e1;
+  background: #fffdf9 !important;
+}
+
+.rituals > article:nth-child(2) h2 {
+  margin: 0 0 11px !important;
+  color: #ef7f32 !important;
+  font-size: 8px !important;
+  line-height: 1 !important;
+  font-weight: 400 !important;
+  letter-spacing: 2px !important;
+}
+
+.rituals > article:nth-child(2) > p {
+  margin: 0 !important;
+  color: #8e8881 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 5.5px !important;
+  line-height: 1.4 !important;
+}
+
+.rituals > article:nth-child(2) > div:nth-of-type(1) {
+  left: 50% !important;
+  bottom: 58px !important;
+  width: 34px !important;
+  height: 28px !important;
+  transform: translateX(-50px);
+}
+
+.rituals > article:nth-child(2) > div:nth-of-type(2) {
+  left: 50% !important;
+  bottom: 46px !important;
+  transform: translateX(-4px);
+}
+
+.rituals > article:nth-child(2) > div:nth-of-type(3) {
+  left: 50% !important;
+  bottom: 54px !important;
+  transform: translateX(46px);
+}
+
+.rituals > article:nth-child(2) > div[aria-label] {
+  left: 50% !important;
+  bottom: 25px !important;
+  transform: translateX(-50%);
+  gap: 7px !important;
+}
+
+.rituals > article:nth-child(3) {
+  position: relative !important;
+  background: #f3a36f !important;
+  overflow: hidden !important;
+}
+
+.rituals > article:nth-child(3) h2 {
+  top: 14px !important;
+  left: 50% !important;
+  width: max-content !important;
+  transform: translateX(-50%) !important;
+  font-size: 7.5px !important;
+  letter-spacing: 2px !important;
+}
+
+.rituals > article:nth-child(3) > div[aria-hidden="true"] {
+  left: 50% !important;
+  bottom: 24px !important;
+  width: 118px !important;
+  height: 118px !important;
+  transform: translateX(-50%) !important;
+}
+
+.rituals > article:nth-child(3) > div[aria-label] {
+  left: 18px !important;
+  bottom: 12px !important;
+  display: flex !important;
+  gap: 6px !important;
+}
+
+.rituals > article:nth-child(3) button {
+  width: 14px !important;
+  height: 14px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+}
+
+.ritual-art {
+  position: relative !important;
+  overflow: hidden;
+  background: #fffdf9;
+}
+
+.ritual-shadow {
+  position: absolute;
+  left: 34px;
+  bottom: 28px;
+  width: 74px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e8edf0;
+  transform: skewX(-18deg);
+}
+
+.ritual-small-fruit {
+  position: absolute;
+  left: 54px;
+  bottom: 48px;
+  width: 34px;
+  height: 10px;
+  background: #f6f1e8;
+  transform: rotate(-18deg);
+}
+
+.ritual-citrus {
+  position: absolute;
+  border: 2px solid #ff9a47;
+  border-radius: 50%;
+}
+
+.ritual-citrus span {
+  position: absolute;
+  display: block;
+  background: #ff9a47;
+}
+
+.ritual-citrus span:nth-child(1) {
+  left: 50%;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  transform: translateX(-1px);
+}
+
+.ritual-citrus span:nth-child(2) {
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 2px;
+  transform: translateY(-1px);
+}
+
+.ritual-citrus span:nth-child(3) {
+  left: 17%;
+  top: 17%;
+  width: 66%;
+  height: 66%;
+  border: 1px solid #ff9a47;
+  border-radius: 50%;
+  background: transparent;
+  transform: rotate(45deg);
+}
+
+.citrus-left {
+  left: 34px;
+  bottom: 54px;
+  width: 54px;
+  height: 54px;
+}
+
+.citrus-right {
+  left: 76px;
+  bottom: 82px;
+  width: 62px;
+  height: 62px;
+}
+
+.ritual-wedge {
+  position: absolute;
+  left: 96px;
+  bottom: 36px;
+  width: 56px;
+  height: 28px;
+  background: #ff9a47;
+  clip-path: polygon(0 22%, 100% 100%, 44% 0);
+  transform: rotate(8deg);
+}
+
+.ritual-cloth {
+  position: absolute;
+  left: 72px;
+  bottom: 22px;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #e4ddd2;
+  background: #f6f1e8;
+}
+
+.ritual-center {
+  position: relative;
+}
+
+.ritual-object {
+  position: absolute;
+  bottom: 58px;
+  height: 28px;
+  border: 1px solid #e8e5db;
+}
+
+.object-left {
+  left: 66px;
+  width: 34px;
+  background: #f2f1ea;
+  box-shadow: 10px 4px 0 #e9e7e0;
+}
+
+.object-center {
+  left: 112px;
+  bottom: 46px;
+  width: 30px;
+  height: 38px;
+  background: #f3a36f;
+  clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%);
+}
+
+.object-right {
+  left: 162px;
+  bottom: 54px;
+  width: 28px;
+  height: 34px;
+  background: #fff;
+}
+
+.ritual-dots {
+  position: absolute;
+  left: 50%;
+  bottom: 25px;
+  display: flex;
+  gap: 7px;
+  transform: translateX(-50%);
+}
+
+.ritual-dots span {
+  width: 5px;
+  height: 5px;
+  border: 1px solid #ef7f32;
+  border-radius: 50%;
+}
+
+.ritual-dots span:nth-child(2) {
+  background: #ef7f32;
+}
+
+.fresh-picks {
+  position: relative !important;
+  overflow: hidden;
+  background: #f3a36f;
+}
+
+.fresh-picks h2 {
+  position: absolute !important;
+  z-index: 2;
+  top: 14px;
+  left: 50%;
+  margin: 0;
+  transform: translateX(-50%);
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 7.5px;
+  line-height: 1;
+  letter-spacing: 2px;
+}
+
+.fresh-orange {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(circle at 35% 28%, #ffad57 0, #f59a3d 44%, #df7629 100%);
+  box-shadow: inset -12px -12px 20px rgba(192, 93, 30, 0.16);
+}
+
+.fresh-orange span {
+  position: absolute;
+  left: 68px;
+  top: -10px;
+  width: 19px;
+  height: 9px;
+  border-radius: 100% 0;
+  background: #6d8d51;
+  transform: rotate(-25deg);
+}
+
+.fresh-controls {
+  position: absolute;
+  z-index: 3;
+  left: 18px;
+  bottom: 12px;
+  display: flex;
+  gap: 6px;
+}
+
+.fresh-controls button {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.fresh-controls button:nth-child(2) {
+  border: 0;
+  background: #fff;
+}
+
 @media (max-width: 900px) {
   .site-header {
     grid-template-columns: 88px 1fr 150px;
