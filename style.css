@@ -157,7 +157,7 @@ article[id] {
   letter-spacing: .16em;
 }
 
-.brand__name i {
+.brand__name em {
   color: var(--orange);
   font-style: normal;
 }
@@ -274,19 +274,19 @@ article[id] {
   margin-bottom: 10px;
 }
 
-.finishes i,
-.dots i {
+.finishes span,
+.dots span {
   width: 5px;
   height: 5px;
   border-radius: 50%;
   background: var(--orange);
 }
 
-.finishes i:nth-child(2) {
+.finishes span:nth-child(2) {
   opacity: .65;
 }
 
-.finishes i:nth-child(3) {
+.finishes span:nth-child(3) {
   background: var(--peach);
 }
 
@@ -368,7 +368,7 @@ article[id] {
   height: 60px;
 }
 
-.olive-plant i {
+.olive-plant span {
   position: absolute;
   width: 10px;
   height: 21px;
@@ -377,49 +377,49 @@ article[id] {
   z-index: 1;
 }
 
-.olive-plant i:nth-child(1) {
+.olive-plant span:nth-child(1) {
   top: 7px;
   left: -12px;
   transform: rotate(-35deg);
 }
 
-.olive-plant i:nth-child(2) {
+.olive-plant span:nth-child(2) {
   top: 22px;
   left: 5px;
   transform: rotate(55deg);
 }
 
-.olive-plant i:nth-child(3) {
+.olive-plant span:nth-child(3) {
   top: 33px;
   left: -15px;
   transform: rotate(-40deg);
 }
 
-.olive-plant i:nth-child(4) {
+.olive-plant span:nth-child(4) {
   top: 43px;
   left: 8px;
   transform: rotate(54deg);
 }
 
-.olive-plant i:nth-child(5) {
+.olive-plant span:nth-child(5) {
   top: 54px;
   left: -19px;
   transform: rotate(-50deg);
 }
 
-.olive-plant i:nth-child(6) {
+.olive-plant span:nth-child(6) {
   top: 64px;
   left: 8px;
   transform: rotate(45deg);
 }
 
-.olive-plant i:nth-child(7) {
+.olive-plant span:nth-child(7) {
   top: 15px;
   left: 12px;
   transform: rotate(48deg);
 }
 
-.olive-plant i:nth-child(8) {
+.olive-plant span:nth-child(8) {
   top: 72px;
   left: -10px;
   transform: rotate(-38deg);
@@ -445,7 +445,7 @@ article[id] {
   background: #dcaa90;
 }
 
-.peach-vase i {
+.peach-vase span {
   position: absolute;
   bottom: 75px;
   left: 21px;
@@ -456,23 +456,23 @@ article[id] {
   transform: rotate(-18deg);
 }
 
-.peach-vase i:nth-child(2) {
+.peach-vase span:nth-child(2) {
   transform: rotate(5deg);
   height: 75px;
 }
 
-.peach-vase i:nth-child(3) {
+.peach-vase span:nth-child(3) {
   transform: rotate(18deg);
   height: 62px;
 }
 
-.peach-vase i:nth-child(4) {
+.peach-vase span:nth-child(4) {
   left: 27px;
   transform: rotate(40deg);
   height: 58px;
 }
 
-.peach-vase i:after {
+.peach-vase span:after {
   content: "";
   position: absolute;
   top: 1px;
@@ -740,13 +740,13 @@ article[id] {
   margin-top: 12px;
 }
 
-.dots i {
+.dots span {
   width: 4px;
   height: 4px;
   background: #d9d5d1;
 }
 
-.dots i:nth-child(2) {
+.dots span:nth-child(2) {
   background: var(--orange);
 }
 
@@ -784,7 +784,7 @@ article[id] {
   opacity: .6;
 }
 
-.fresh__orange i {
+.fresh__orange span {
   position: absolute;
   top: -8px;
   left: 50%;
@@ -951,7 +951,7 @@ article[id] {
   height: 84px;
 }
 
-.bowl-fruit i,
+.bowl-fruit span,
 .loose-fruit {
   position: absolute;
   width: 29px;
@@ -961,37 +961,37 @@ article[id] {
   box-shadow: inset -3px -3px 5px #a9532044;
 }
 
-.bowl-fruit i:nth-child(1) {
+.bowl-fruit span:nth-child(1) {
   left: 16px;
   bottom: 7px;
 }
 
-.bowl-fruit i:nth-child(2) {
+.bowl-fruit span:nth-child(2) {
   left: 39px;
   bottom: 1px;
 }
 
-.bowl-fruit i:nth-child(3) {
+.bowl-fruit span:nth-child(3) {
   left: 62px;
   bottom: 9px;
 }
 
-.bowl-fruit i:nth-child(4) {
+.bowl-fruit span:nth-child(4) {
   left: 85px;
   bottom: 0;
 }
 
-.bowl-fruit i:nth-child(5) {
+.bowl-fruit span:nth-child(5) {
   left: 105px;
   bottom: 8px;
 }
 
-.bowl-fruit i:nth-child(6) {
+.bowl-fruit span:nth-child(6) {
   left: 35px;
   bottom: 29px;
 }
 
-.bowl-fruit i:nth-child(7) {
+.bowl-fruit span:nth-child(7) {
   left: 72px;
   bottom: 32px;
 }
@@ -1018,7 +1018,7 @@ article[id] {
   box-shadow: 0 5px 9px #8882;
 }
 
-.stems-vase i {
+.stems-vase span {
   position: absolute;
   bottom: 53px;
   left: 15px;
@@ -1028,12 +1028,12 @@ article[id] {
   transform: rotate(-15deg);
 }
 
-.stems-vase i:nth-child(2) {
+.stems-vase span:nth-child(2) {
   height: 78px;
   transform: rotate(4deg);
 }
 
-.stems-vase i:nth-child(3) {
+.stems-vase span:nth-child(3) {
   height: 65px;
   transform: rotate(20deg);
 }
@@ -1115,7 +1115,7 @@ article[id] {
   background: #fae4d5;
 }
 
-.product-preview i {
+.product-preview span {
   position: absolute;
   width: 26px;
   height: 35px;
@@ -1124,7 +1124,7 @@ article[id] {
   box-shadow: inset -5px 0 6px #ad653044;
 }
 
-.product-preview i:before {
+.product-preview span:before {
   content: "";
   position: absolute;
   left: 8px;
@@ -1170,24 +1170,24 @@ article[id] {
   gap: 3px;
 }
 
-.swatches i {
+.swatches span {
   flex: 1;
   background: #ffe8d6;
 }
 
-.swatches i:nth-child(2) {
+.swatches span:nth-child(2) {
   background: #f5cdb6;
 }
 
-.swatches i:nth-child(3) {
+.swatches span:nth-child(3) {
   background: #ecf0f3;
 }
 
-.swatches i:nth-child(4) {
+.swatches span:nth-child(4) {
   background: #efebe5;
 }
 
-.swatches i:nth-child(5) {
+.swatches span:nth-child(5) {
   background: #ffcba0;
 }
 
@@ -1314,7 +1314,7 @@ article[id] {
   background: #fff;
 }
 
-.look-bottle i {
+.look-bottle span {
   position: absolute;
   bottom: 87px;
   left: 12px;
