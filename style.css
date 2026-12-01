@@ -951,7 +951,7 @@ article[id] {
   height: 84px;
 }
 
-.bowl-fruit span,
+.bowl-fruit .fruit,
 .loose-fruit {
   position: absolute;
   width: 29px;
@@ -961,37 +961,37 @@ article[id] {
   box-shadow: inset -3px -3px 5px #a9532044;
 }
 
-.bowl-fruit span:nth-child(1) {
+.bowl-fruit .fruit:nth-child(1) {
   left: 16px;
   bottom: 7px;
 }
 
-.bowl-fruit span:nth-child(2) {
+.bowl-fruit .fruit:nth-child(2) {
   left: 39px;
   bottom: 1px;
 }
 
-.bowl-fruit span:nth-child(3) {
+.bowl-fruit .fruit:nth-child(3) {
   left: 62px;
   bottom: 9px;
 }
 
-.bowl-fruit span:nth-child(4) {
+.bowl-fruit .fruit:nth-child(4) {
   left: 85px;
   bottom: 0;
 }
 
-.bowl-fruit span:nth-child(5) {
+.bowl-fruit .fruit:nth-child(5) {
   left: 105px;
   bottom: 8px;
 }
 
-.bowl-fruit span:nth-child(6) {
+.bowl-fruit .fruit:nth-child(6) {
   left: 35px;
   bottom: 29px;
 }
 
-.bowl-fruit span:nth-child(7) {
+.bowl-fruit .fruit:nth-child(7) {
   left: 72px;
   bottom: 32px;
 }
