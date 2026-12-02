@@ -1476,6 +1476,54 @@ article[id] {
 }
 
 /* Responsive layouts */
+@media (min-width: 901px) and (max-width: 1100px) {
+  :root {
+    --space: clamp(20px, 3vw, 32px);
+  }
+
+  .page {
+    width: calc(100% - 32px);
+    margin: 16px auto;
+  }
+
+  .header {
+    grid-template-columns: 112px minmax(0, 1fr) 112px;
+    padding-inline: 20px;
+  }
+
+  .nav ul {
+    gap: clamp(5px, .9vw, 10px);
+  }
+
+  .nav a,
+  .header__actions>a {
+    font-size: 7px;
+  }
+
+  .header__actions {
+    gap: 7px;
+  }
+
+  .bag {
+    padding: 4px 7px;
+  }
+
+  .hero {
+    min-height: 310px;
+    padding-block: 28px;
+  }
+
+  .features {
+    gap: 22px;
+    padding-block: 36px;
+  }
+
+  .product {
+    gap: 14px;
+    padding-block: 24px;
+  }
+}
+
 @media(max-width:900px) {
   .page {
       width: min(760px, calc(100% - 28px));
