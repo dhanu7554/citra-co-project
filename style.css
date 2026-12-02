@@ -33,8 +33,8 @@ body {
 }
 
 .page {
-  width: min(1160px, calc(100% - 40px));
-  margin: 30px auto;
+  width: 100%;
+  margin: 0 auto;
   background: #fff;
   box-shadow: 0 12px 38px #3332;
   overflow: hidden;
@@ -1481,11 +1481,6 @@ article[id] {
     --space: clamp(20px, 3vw, 32px);
   }
 
-  .page {
-    width: calc(100% - 32px);
-    margin: 16px auto;
-  }
-
   .header {
     grid-template-columns: 112px minmax(0, 1fr) 112px;
     padding-inline: 20px;
@@ -1525,11 +1520,6 @@ article[id] {
 }
 
 @media(max-width:900px) {
-  .page {
-      width: min(760px, calc(100% - 28px));
-      margin: 14px auto;
-  }
-
   .header {
       grid-template-columns: 100px 1fr 112px;
       padding-inline: 22px;
@@ -1574,11 +1564,6 @@ article[id] {
 }
 
 @media(max-width:600px) {
-  .page {
-      width: 100%;
-      margin: 0;
-  }
-
   .header {
       grid-template-columns: 1fr auto;
       gap: 10px;
